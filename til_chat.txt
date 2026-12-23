@@ -1,24 +1,25 @@
 
-Hei Gemini! Her er dagens tall (2026-12-22).
+Hei Gemini! Her er dagens tall (2026-12-23).
 
 Kropp & Helse:
 - Vekt: 93.5 kg
-- Fettprosent: 23.9%
-- Hvilepuls: 57
-- Stress: 45
-- HRV: Siste natt: 40 ms | Ukesnitt: 47 ms | Status: UNBALANCED
+- Fettprosent: 23.8%
+- Hvilepuls: 51
+- Stress: 27
+- HRV: Siste natt: 46 ms | Ukesnitt: 46 ms | Status: UNBALANCED
 
 Ytelse (VO2 Max):
 - Løp: 50.0
 - Sykkel: 50.0
 
 Belastning (Training Status):
-- Akutt Load (7 dager): 204
+- Akutt Load (7 dager): 249
 - Kronisk Load (4 uker): 219
-- Load Ratio: 0.9
+- Load Ratio: 1.1
 
 Dagens Økter:
-Ingen trening i dag.
+- Zwift - 2004: 50m | Load: N/A
+
 
 Gi en kort analyse av dagens status.
     
